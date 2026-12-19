@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RideBookDriver" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/rb_primary</item>
+        <item name="colorPrimaryVariant">@color/rb_primary_dark</item>
+        <item name="colorOnPrimary">@color/rb_white</item>
+        <item name="android:statusBarColor">@color/rb_primary</item>
+        <item name="android:navigationBarColor">@color/rb_surface</item>
+        <item name="android:windowBackground">@color/rb_surface</item>
+    </style>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rb_primary">#1652F0</color>
+    <color name="rb_primary_dark">#0E3EC4</color>
+    <color name="rb_surface">#F4F6FA</color>
+    <color name="rb_white">#FFFFFF</color>
+    <color name="rb_ink">#0F172A</color>
+</resources>

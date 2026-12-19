@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer ring -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M54,24A30,30 0 1,0 54,84A30,30 0 1,0 54,24Z" />
+    <!-- Steering wheel / car badge glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,58L38,44C39.2,40.4 42.5,38 46.3,38H61.7C65.5,38 68.8,40.4 70,44L74,58C75.2,58.6 76,59.9 76,61.3V69C76,70.7 74.7,72 73,72H70C68.3,72 67,70.7 67,69V66H41V69C41,70.7 39.7,72 38,72H35C33.3,72 32,70.7 32,69V61.3C32,59.9 32.8,58.6 34,58ZM42.8,45.5L40.3,54H67.7L65.2,45.5C64.6,43.7 63,42.5 61.1,42.5H46.9C45,42.5 43.4,43.7 42.8,45.5ZM42,60.5A3,3 0 1,0 42,66.5A3,3 0 1,0 42,60.5ZM66,60.5A3,3 0 1,0 66,66.5A3,3 0 1,0 66,60.5Z" />
+</vector>
